@@ -36,21 +36,23 @@ Lean checks rank over both $\mathbb Q$ and $\mathbb R$. The maximum ranges over 
 
 The proof needs a witness close to the optimum. It suffices to prove the second-order conditions for a smooth auxiliary problem.
 
-1. Perturb the matrices using a dyadic step. On every projector, $|\widetilde f-f|\le 2^{-t}/16$. Let $Z$ maximize $\widetilde f$, set $z=\widetilde y(Z)$ and write $g=\min_j g_j$.
-2. Let $2^b$ bound the Lipschitz constant of $g$ on the measurement box. Set $T=2^{2b+t+4}$ and maximize
+**1.** Perturb the matrices using a dyadic step. On every projector, $|\widetilde f-f|\le 2^{-t}/16$. Let $Z$ maximize $\widetilde f$, set $z=\widetilde y(Z)$ and write $g=\min_j g_j$.
 
-   ```math
-   F(P)=\mathrm{tr}(\widetilde C P)-T\lVert\widetilde y(P)-z\rVert_2^2.
-   ```
+**2.** Let $2^b$ bound the Lipschitz constant of $g$ on the measurement box. Set $T=2^{2b+t+4}$ and maximize
 
-   For a maximizer $P$ and $r=\lVert\widetilde y(P)-z\rVert_2$, comparison with $Z$ gives
+$$
+F(P)=\mathrm{tr}(\widetilde C P)-T\lVert\widetilde y(P)-z\rVert_2^2.
+$$
 
-   ```math
-   \widetilde f(Z)-\widetilde f(P)\le 2^b r-Tr^2\le 2^{-t}/16.
-   ```
+For a maximizer $P$ and $r=\lVert\widetilde y(P)-z\rVert_2$, comparison with $Z$ gives
 
-3. Along $e^{sK}Pe^{-sK}$ with $K^\top=-K$, the first variation gives the pencil with $w=-2T(\widetilde y(P)-z)$. On the kernel of the $k$ measurement derivatives the extra quadratic term in the second variation vanishes. The resulting sign condition bounds the number of inversions by $k$.
-4. The auxiliary function $\min\lbrace \widetilde f(\cdot),\widetilde f(P)\rbrace$ has $P$ as an exact maximizer and stays within $2^{-t}/8$ of $f$. The algorithm never needs $Z$, $z$ or this auxiliary function.
+$$
+\widetilde f(Z)-\widetilde f(P)\le 2^b r-Tr^2\le 2^{-t}/16.
+$$
+
+**3.** Along $e^{sK}Pe^{-sK}$ with $K^\top=-K$, the first variation gives the pencil with $w=-2T(\widetilde y(P)-z)$. On the kernel of the $k$ measurement derivatives the extra quadratic term in the second variation vanishes. The resulting sign condition bounds the number of inversions by $k$.
+
+**4.** The auxiliary function $\min\lbrace \widetilde f(\cdot),\widetilde f(P)\rbrace$ has $P$ as an exact maximizer and stays within $2^{-t}/8$ of $f$. The algorithm never needs $Z$, $z$ or this auxiliary function.
 
 See [Penalty](FairPCA/Penalty.lean), [PenaltyBounds](FairPCA/PenaltyBounds.lean), [Quadratic](FairPCA/Quadratic.lean), [Rotation](FairPCA/Rotation.lean) and [Inversions](FairPCA/Inversions.lean). This argument suffices for additive approximation. It leaves the stronger assertion about arbitrary local maximizers of the nonsmooth objective outside the proof. The older [`theorem1_spectral`](FairPCA/Main.lean) and [`Problem.correct`](FairPCA/Quantitative.lean) retain intermediate hypotheses. Start with [`correct_of_systems`](FairPCA/Compile.lean) for the stronger result.
 
@@ -142,16 +144,20 @@ entries for $R$ common signature queries, including padding. [MarkedPick](FairPC
 
 ### How the bit-time proof closes
 
-1. **Initial access.** [LiftGrid](FairPCA/LiftGrid.lean) interpolates one variable at a time. From the input table it computes the value of each polynomial at arbitrary rational arguments in polynomial bit time for a fixed dimension cap. [RecReads](FairPCA/RecReads.lean) reads the relation tags and handles padding.
-2. **Degree and evaluation.** [`Rapid`](FairPCA/Rapid.lean) pairs a polynomial degree bound with a proof that the machine can compute exact rational values on any uniformly accessible input tuple. [RapidFamily](FairPCA/RapidFamily.lean) uses one exponent for all indices of a table. [MarkedInterpolation](FairPCA/MarkedInterpolation.lean) and [MarkedTime](FairPCA/MarkedTime.lean) establish these properties for the candidate products, sampler and query.
-3. **Matrix size and bit cost.** Suppose $b$ bounds the total degrees of the coefficients of both polynomials in the trailing variables. For matrix order $n_H$ and padded division parameter $l$, [LiftDegree](FairPCA/LiftDegree.lean) bounds each projected characteristic coefficient's degree by
+**1. Initial access.** [LiftGrid](FairPCA/LiftGrid.lean) interpolates one variable at a time. From the input table it computes the value of each polynomial at arbitrary rational arguments in polynomial bit time for a fixed dimension cap. [RecReads](FairPCA/RecReads.lean) reads the relation tags and handles padding.
 
-   ```math
-   n_H\bigl(2b(n_H+l)+(n_H+l)b+b\bigr).
-   ```
+**2. Degree and evaluation.** [`Rapid`](FairPCA/Rapid.lean) pairs a polynomial degree bound with a proof that the machine can compute exact rational values on any uniformly accessible input tuple. [RapidFamily](FairPCA/RapidFamily.lean) uses one exponent for all indices of a table. [MarkedInterpolation](FairPCA/MarkedInterpolation.lean) and [MarkedTime](FairPCA/MarkedTime.lean) establish these properties for the candidate products, sampler and query.
 
-   [LiftTape](FairPCA/LiftTape.lean) and [LiftRapid](FairPCA/LiftRapid.lean) implement the actual determinant and coefficient calculations. The recursion evaluates these polynomials on demand. It never needs a full expansion of the multivariate coefficients. The [time-to-length bound](FairPCA/Machine/UniformPoly.lean) controls the binary values produced by the transducers.
-4. **Uniform recursion.** [RecSlice](FairPCA/RecSlice.lean) bounds every intermediate list of distinct sign patterns using the pattern count. [RecLoop](FairPCA/RecLoop.lean) compiles a single step on all valid intermediate states. [RecStep](FairPCA/RecStep.lean) uses one enumeration in one fewer variable, then [merges the decoded fibers](FairPCA/RecMerge.lean). [RecEnumerate](FairPCA/RecEnumerate.lean) iterates over the tests and inducts on the fixed dimension. [RecSolver](FairPCA/RecSolver.lean) handles every dimension up to the cap with a single machine. No real sample coordinate is part of the machine input.
-5. **Composition.** [GridComplete](FairPCA/GridComplete.lean) proves `Nonempty (Grid.Solver R)` for every $R$. [PaperTheorem](FairPCA/PaperTheorem.lean) instantiates $R=(k+1)(k+3)$ for $k$ measurements, or $R=(g+1)(g+3)$ for $g$ groups. The theorem parameters are now just the fixed count and the ordinary mathematical input assumptions.
+**3. Matrix size and bit cost.** Suppose $b$ bounds the total degrees of the coefficients of both polynomials in the trailing variables. For matrix order $n_H$ and padded division parameter $l$, [LiftDegree](FairPCA/LiftDegree.lean) bounds each projected characteristic coefficient's degree by
+
+$$
+n_H\bigl(2b(n_H+l)+(n_H+l)b+b\bigr).
+$$
+
+[LiftTape](FairPCA/LiftTape.lean) and [LiftRapid](FairPCA/LiftRapid.lean) implement the actual determinant and coefficient calculations. The recursion evaluates these polynomials on demand. It never needs a full expansion of the multivariate coefficients. The [time-to-length bound](FairPCA/Machine/UniformPoly.lean) controls the binary values produced by the transducers.
+
+**4. Uniform recursion.** [RecSlice](FairPCA/RecSlice.lean) bounds every intermediate list of distinct sign patterns using the pattern count. [RecLoop](FairPCA/RecLoop.lean) compiles a single step on all valid intermediate states. [RecStep](FairPCA/RecStep.lean) uses one enumeration in one fewer variable, then [merges the decoded fibers](FairPCA/RecMerge.lean). [RecEnumerate](FairPCA/RecEnumerate.lean) iterates over the tests and inducts on the fixed dimension. [RecSolver](FairPCA/RecSolver.lean) handles every dimension up to the cap with a single machine. No real sample coordinate is part of the machine input.
+
+**5. Composition.** [GridComplete](FairPCA/GridComplete.lean) proves `Nonempty (Grid.Solver R)` for every $R$. [PaperTheorem](FairPCA/PaperTheorem.lean) instantiates $R=(k+1)(k+3)$ for $k$ measurements, or $R=(g+1)(g+3)$ for $g$ groups. The theorem parameters are now just the fixed count and the ordinary mathematical input assumptions.
 
 The modules in [Machine](FairPCA/Machine) adapt the tape, arithmetic and determinant infrastructure from SmoothedSDPLean. All these modules are included here. See the [README](README.md) for build and verification instructions.
