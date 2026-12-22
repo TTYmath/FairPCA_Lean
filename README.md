@@ -5,13 +5,13 @@ This repository formalizes **Theorem 1** of Tianyun Tang’s *Fair PCA is polyno
 For a fixed number of groups $k$, let $B_1,\ldots,B_k$ be rational symmetric matrices of order $n$. Define
 
 $$
-f(P)=\min_{1\le i\le k}\operatorname{tr}(B_i P).
+f(P)=\min_{1\le i\le k}\mathrm{tr}(B_i P).
 $$
 
 For every $0\le d\le n$ and precision $t$, the algorithm returns a rational matrix $Q$ with
 
 $$
-Q^\top=Q,\qquad Q^2=Q,\qquad \operatorname{rank}(Q)=d,
+Q^\top=Q,\qquad Q^2=Q,\qquad \mathrm{rank}(Q)=d,
 \qquad f(Q)\ge \max_{P\in\mathrm{Gr}(d,n)} f(P)-2^{-t},
 $$
 
