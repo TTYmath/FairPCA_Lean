@@ -1,0 +1,11 @@
+name = "FairPCA"
+version = "0.4.0"
+defaultTargets = ["FairPCA"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "FairPCA"

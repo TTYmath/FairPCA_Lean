@@ -1,0 +1,988 @@
+Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)
+✔ [8558/8827] Built FairPCA.Machine.Word (1.2s)
+✔ [8559/8827] Built FairPCA.Machine.BitMachine (1.4s)
+✔ [8560/8827] Built FairPCA.Machine.FLRecurrence (2.1s)
+✔ [8561/8827] Built FairPCA.Machine.Tape (1.8s)
+✔ [8562/8827] Built FairPCA.Machine.Multitape (2.3s)
+✔ [8563/8827] Built FairPCA.Machine.TapeCompose (2.5s)
+✔ [8564/8827] Built FairPCA.Machine.UniformDualLoop (1.5s)
+✔ [8565/8827] Built FairPCA.Machine.TapeMap (1.6s)
+✔ [8566/8827] Built FairPCA.Basic (7.7s)
+✔ [8567/8827] Built FairPCA.MinorHeight (8.2s)
+✔ [8568/8827] Built FairPCA.SampleVariations (8.5s)
+✔ [8569/8827] Built FairPCA.Filter (8.7s)
+✔ [8570/8827] Built FairPCA.CriticalPoint (8.7s)
+✔ [8571/8827] Built FairPCA.SignRows (9.0s)
+✔ [8572/8827] Built FairPCA.MinorBasis (9.3s)
+✔ [8573/8827] Built FairPCA.Machine.DenseCode (11s)
+✔ [8574/8827] Built FairPCA.HermiteInterpolation (20s)
+✔ [8575/8827] Built FairPCA.Bisection (20s)
+✔ [8576/8827] Built FairPCA.Grid (20s)
+✔ [8577/8827] Built FairPCA.Coordinates (20s)
+✔ [8578/8827] Built FairPCA.Degree (20s)
+✔ [8579/8827] Built FairPCA.HermiteMoments (20s)
+✔ [8580/8827] Built FairPCA.Density (21s)
+✔ [8581/8827] Built FairPCA.CriticalCount (21s)
+✔ [8582/8827] Built FairPCA.Projectors (21s)
+✔ [8583/8827] Built FairPCA.Expr (20s)
+✔ [8584/8827] Built FairPCA.Cost (20s)
+✔ [8585/8827] Built FairPCA.SignBasis (19s)
+✔ [8586/8827] Built FairPCA.CriticalShift (20s)
+✔ [8587/8827] Built FairPCA.FilterMatrix (20s)
+✔ [8588/8827] Built FairPCA.Perturbation (20s)
+✔ [8589/8827] Built FairPCA.Machine.UniformCode (10s)
+✔ [8590/8827] Built FairPCA.Machine.SlackCostField (9.0s)
+✔ [8591/8827] Built FairPCA.Driver (9.0s)
+✔ [8592/8827] Built FairPCA.HermiteInertia (10s)
+✔ [8593/8827] Built FairPCA.SignStrategy (10s)
+✔ [8594/8827] Built FairPCA.CriticalCells (11s)
+✔ [8595/8827] Built FairPCA.PerturbationBound (10s)
+✔ [8596/8827] Built FairPCA.Residual (11s)
+✔ [8597/8827] Built FairPCA.Search (11s)
+✔ [8598/8827] Built FairPCA.Machine.UniformPoly (10s)
+✔ [8599/8827] Built FairPCA.Recovery (10s)
+✔ [8600/8827] Built FairPCA.Spectral (11s)
+✔ [8601/8827] Built FairPCA.Machine.FLSize (5.3s)
+✔ [8602/8827] Built FairPCA.HermiteRoots (11s)
+✔ [8603/8827] Built FairPCA.SampleSignature (11s)
+✔ [8604/8827] Built FairPCA.SignProducts (16s)
+✔ [8605/8827] Built FairPCA.MinorBound (18s)
+✔ [8606/8827] Built FairPCA.Certificate (18s)
+✔ [8607/8827] Built FairPCA.Objective (18s)
+✔ [8608/8827] Built FairPCA.QueryBits (19s)
+✔ [8609/8827] Built FairPCA.Machine.UniformClosure (19s)
+✔ [8610/8827] Built FairPCA.Bounds (19s)
+✔ [8611/8827] Built FairPCA.PerturbedWindow (19s)
+✔ [8612/8827] Built FairPCA.Machine.UniformBase (19s)
+✔ [8613/8827] Built FairPCA.NormCheck (19s)
+✔ [8614/8827] Built FairPCA.FilterAction (19s)
+✔ [8615/8827] Built FairPCA.Inversions (18s)
+✔ [8616/8827] Built FairPCA.SampleJumps (10s)
+✔ [8617/8827] Built FairPCA.HermitePairs (10s)
+✔ [8618/8827] Built FairPCA.Volume (21s)
+✔ [8619/8827] Built FairPCA.Shift (21s)
+✔ [8620/8827] Built FairPCA.Theorem (7.1s)
+✔ [8621/8827] Built FairPCA.MinorInput (7.4s)
+✔ [8622/8827] Built FairPCA.ColumnSelection (7.3s)
+✔ [8623/8827] Built FairPCA.Machine.UniformTab (10s)
+✔ [8624/8827] Built FairPCA.Machine.NatOps (10s)
+✔ [8625/8827] Built FairPCA.Machine.UniformSum (11s)
+✔ [8626/8827] Built FairPCA.PerturbLoss (11s)
+✔ [8627/8827] Built FairPCA.Machine.WordCore (11s)
+✔ [8628/8827] Built FairPCA.Hermite (11s)
+✔ [8629/8827] Built FairPCA.Rotation (11s)
+✔ [8630/8827] Built FairPCA.VolumeSearch (11s)
+✔ [8631/8827] Built FairPCA.QuantGap (11s)
+✔ [8632/8827] Built FairPCA.Sparse (8.3s)
+✔ [8633/8827] Built FairPCA.MinorBits (8.3s)
+✔ [8634/8827] Built FairPCA.Height (8.3s)
+✔ [8635/8827] Built FairPCA.Reduction (8.8s)
+✔ [8636/8827] Built FairPCA.Machine.UniformSliceMatrix (5.4s)
+✔ [8637/8827] Built FairPCA.Machine.UniformParse (5.4s)
+✔ [8638/8827] Built FairPCA.Machine.WordDistribute (6.4s)
+✔ [8639/8827] Built FairPCA.HermiteRat (6.0s)
+✔ [8640/8827] Built FairPCA.VolumeBits (6.3s)
+✔ [8641/8827] Built FairPCA.VolumeDet (6.4s)
+✔ [8642/8827] Built FairPCA.MultiplierHeight (6.4s)
+✔ [8643/8827] Built FairPCA.MatrixHeight (6.2s)
+✔ [8644/8827] Built FairPCA.Budget (6.1s)
+✔ [8645/8827] Built FairPCA.Machine.UniformLength (5.3s)
+✔ [8646/8827] Built FairPCA.Machine.ReadUnary (5.6s)
+✔ [8647/8827] Built FairPCA.Machine.WordLibrary (5.4s)
+✔ [8648/8827] Built FairPCA.HermiteSolve (5.7s)
+✔ [8649/8827] Built FairPCA.SignGreedy (6.4s)
+✔ [8650/8827] Built FairPCA.VolumeRecover (6.8s)
+✔ [8651/8827] Built FairPCA.MinorCompute (6.9s)
+✔ [8652/8827] Built FairPCA.Oracle (6.2s)
+✔ [8653/8827] Built FairPCA.Machine.ReadNatural (6.2s)
+✔ [8654/8827] Built FairPCA.Machine.WordScalar (5.8s)
+✔ [8655/8827] Built FairPCA.Machine.NatBits (6.4s)
+✔ [8656/8827] Built FairPCA.ProjectionCramer (5.7s)
+✔ [8657/8827] Built FairPCA.SignReadout (5.7s)
+✔ [8658/8827] Built FairPCA.MinorSearch (5.5s)
+✔ [8659/8827] Built FairPCA.VolumeSizes (5.9s)
+✔ [8660/8827] Built FairPCA.Witness (5.7s)
+✔ [8661/8827] Built FairPCA.Machine.WordAggregate (9.3s)
+✔ [8662/8827] Built FairPCA.ExprBits (12s)
+✔ [8663/8827] Built FairPCA.Machine.ReadEntry (5.9s)
+✔ [8664/8827] Built FairPCA.Machine.NatCarry (6.3s)
+✔ [8665/8827] Built FairPCA.SignCompute (7.6s)
+✔ [8666/8827] Built FairPCA.TapeExponentPad (8.6s)
+✔ [8667/8827] Built FairPCA.VolumeWork (9.7s)
+✔ [8668/8827] Built FairPCA.Filtered (9.7s)
+✔ [8669/8827] Built FairPCA.Frames (9.7s)
+✔ [8670/8827] Built FairPCA.Machine.DetEncoding (9.5s)
+✔ [8671/8827] Built FairPCA.MinorCost (10s)
+✔ [8672/8827] Built FairPCA.InputBits (9.4s)
+✔ [8673/8827] Built FairPCA.Machine.ReadRational (8.7s)
+✔ [8674/8827] Built FairPCA.Machine.NatFold (6.0s)
+✔ [8675/8827] Built FairPCA.Machine.DetProgram (6.4s)
+✔ [8676/8827] Built FairPCA.Main (6.7s)
+✔ [8677/8827] Built FairPCA.Quadratic (6.7s)
+✔ [8678/8827] Built FairPCA.Machine.RationalGCD (6.3s)
+✔ [8679/8827] Built FairPCA.FastRecovery (6.9s)
+✔ [8680/8827] Built FairPCA.Machine.NatMachines (6.2s)
+✔ [8681/8827] Built FairPCA.Machine.DetTime (5.1s)
+✔ [8682/8827] Built FairPCA.QuantBox (5.2s)
+✔ [8683/8827] Built FairPCA.Machine.RationalParts (5.3s)
+✔ [8684/8827] Built FairPCA.SmallSystems (5.4s)
+✔ [8685/8827] Built FairPCA.Machine.RationalMachines (5.0s)
+✔ [8686/8827] Built FairPCA.QuantFilter (5.6s)
+✔ [8687/8827] Built FairPCA.Compress (5.2s)
+✔ [8688/8827] Built FairPCA.ScalarTests (5.5s)
+✔ [8689/8827] Built FairPCA.Machine.DeterminantMachine (5.4s)
+✔ [8690/8827] Built FairPCA.QuantParameters (5.8s)
+✔ [8691/8827] Built FairPCA.Charts (5.0s)
+✔ [8692/8827] Built FairPCA.ClearTests (6.3s)
+✔ [8693/8827] Built FairPCA.FixedK (7.4s)
+✔ [8694/8827] Built FairPCA.ChartData (5.3s)
+✔ [8695/8827] Built FairPCA.PolyColumns (5.5s)
+✔ [8696/8827] Built FairPCA.ClearPoly (5.7s)
+✔ [8697/8827] Built FairPCA.Relations (5.8s)
+✔ [8698/8827] Built FairPCA.Quantitative (5.2s)
+✔ [8699/8827] Built FairPCA.ColumnDegree (14s)
+✔ [8700/8827] Built FairPCA.ColumnHeight (14s)
+✔ [8701/8827] Built FairPCA.SourceHeight (16s)
+✔ [8702/8827] Built FairPCA.FilterDegree (16s)
+✔ [8703/8827] Built FairPCA.TapeObjectiveFormula (16s)
+✔ [8704/8827] Built FairPCA.PenaltyBounds (16s)
+✔ [8705/8827] Built FairPCA.FilterHeight (16s)
+✔ [8706/8827] Built FairPCA.Sample (16s)
+✔ [8707/8827] Built FairPCA.Header (16s)
+✔ [8708/8827] Built FairPCA.PolyTests (16s)
+✔ [8709/8827] Built FairPCA.RecoveryCost (16s)
+✔ [8710/8827] Built FairPCA.MinorWork (17s)
+✔ [8711/8827] Built FairPCA.ProjectionProduct (9.9s)
+✔ [8712/8827] Built FairPCA.Penalty (10s)
+✔ [8713/8827] Built FairPCA.TapeRead (10s)
+✔ [8714/8827] Built FairPCA.PencilHeight (10s)
+✔ [8715/8827] Built FairPCA.RadiusFormula (10s)
+✔ [8716/8827] Built FairPCA.BlockDegree (10s)
+✔ [8717/8827] Built FairPCA.NumHeight (10s)
+✔ [8718/8827] Built FairPCA.ArithmeticBits (11s)
+✔ [8719/8827] Built FairPCA.BitTheorem (8.8s)
+✔ [8720/8827] Built FairPCA.TapeArray (8.7s)
+✔ [8721/8827] Built FairPCA.TapeMax (8.8s)
+✔ [8722/8827] Built FairPCA.TapeProject (8.8s)
+✔ [8723/8827] Built FairPCA.ArithmeticCharge (7.7s)
+✔ [8724/8827] Built FairPCA.BlockHeight (9.2s)
+✔ [8725/8827] Built FairPCA.SampleFiber (9.1s)
+✔ [8726/8827] Built FairPCA.ThresholdBits (8.8s)
+✔ [8727/8827] Built FairPCA.AllRanks (8.9s)
+✔ [8728/8827] Built FairPCA.TapeNat (8.8s)
+✔ [8729/8827] Built FairPCA.ReplyFormula (9.1s)
+✔ [8730/8827] Built FairPCA.TapeRadius (8.9s)
+✔ [8731/8827] Built FairPCA.TapeProjectKey (9.1s)
+✔ [8732/8827] Built FairPCA.SampleSigns (8.5s)
+✔ [8733/8827] Built FairPCA.Resources (12s)
+✔ [8734/8827] Built FairPCA.HermiteTape (14s)
+✔ [8735/8827] Built FairPCA.SignLoop (14s)
+✔ [8736/8827] Built FairPCA.TapeExponentTuple (14s)
+✔ [8737/8827] Built FairPCA.SampleHermite (13s)
+✔ [8738/8827] Built FairPCA.SampleGridPad (14s)
+✔ [8739/8827] Built FairPCA.TapeReply (14s)
+✔ [8740/8827] Built FairPCA.TapeProjectScan (14s)
+✔ [8741/8827] Built FairPCA.SignGlobal (14s)
+✔ [8742/8827] Built FairPCA.SampleAll (14s)
+✔ [8743/8827] Built FairPCA.Monomials (7.4s)
+✔ [8744/8827] Built FairPCA.Compile (7.8s)
+✔ [8745/8827] Built FairPCA.HermiteMachine (10s)
+✔ [8746/8827] Built FairPCA.SignWords (10s)
+✔ [8747/8827] Built FairPCA.RecLoop (10s)
+✔ [8748/8827] Built FairPCA.SampleRational (10s)
+✔ [8749/8827] Built FairPCA.TapeExponentTest (10s)
+✔ [8750/8827] Built FairPCA.TapeProjectLoop (10s)
+✔ [8751/8827] Built FairPCA.TapeChartTuple (10s)
+✔ [8752/8827] Built FairPCA.PatternBound (10s)
+✔ [8753/8827] Built FairPCA.SystemDegree (5.8s)
+✔ [8754/8827] Built FairPCA.SignGram (9.3s)
+✔ [8755/8827] Built FairPCA.SampleTime (9.8s)
+✔ [8756/8827] Built FairPCA.TapeProjectRecover (9.9s)
+✔ [8757/8827] Built FairPCA.TapeObjective (10s)
+✔ [8758/8827] Built FairPCA.SignProjection (10s)
+✔ [8759/8827] Built FairPCA.SystemCode (9.5s)
+✔ [8760/8827] Built FairPCA.AuxHeight (9.7s)
+✔ [8761/8827] Built FairPCA.TapeCharts (13s)
+✔ [8762/8827] Built FairPCA.SignStage (5.6s)
+✔ [8763/8827] Built FairPCA.TapeExponentMin (15s)
+✔ [8764/8827] Built FairPCA.SampleInterpolation (5.7s)
+✔ [8765/8827] Built FairPCA.ProjectionLocal (5.7s)
+✔ [8766/8827] Built FairPCA.Literals (5.4s)
+✔ [8767/8827] Built FairPCA.SignTape (6.1s)
+✔ [8768/8827] Built FairPCA.SampleMoments (8.8s)
+✔ [8769/8827] Built FairPCA.SampleFilter (8.9s)
+✔ [8770/8827] Built FairPCA.ProjectionLocalPoly (8.7s)
+✔ [8771/8827] Built FairPCA.ProjectionProfiles (8.9s)
+✔ [8772/8827] Built FairPCA.SystemHeight (8.7s)
+✔ [8773/8827] Built FairPCA.ProjectionLocalMatrix (9.4s)
+✔ [8774/8827] Built FairPCA.TapeExponent (16s)
+✔ [8775/8827] Built FairPCA.SampleMachine (7.5s)
+✔ [8776/8827] Built FairPCA.TapeColumns (7.7s)
+✔ [8777/8827] Built FairPCA.ProjectionLocalSample (7.6s)
+✔ [8778/8827] Built FairPCA.ProjectionAuxiliary (7.7s)
+✔ [8779/8827] Built FairPCA.ProjectionLocalEntry (7.4s)
+✔ [8780/8827] Built FairPCA.TapeColumnsClear (5.4s)
+✔ [8781/8827] Built FairPCA.ProjectionAuxWidth (5.5s)
+✔ [8782/8827] Built FairPCA.LiftAlgebra (5.5s)
+✔ [8783/8827] Built FairPCA.Batch (15s)
+✔ [8784/8827] Built FairPCA.ProjectionComplete (7.4s)
+✔ [8785/8827] Built FairPCA.LiftTape (7.4s)
+✔ [8786/8827] Built FairPCA.LiftDegree (7.5s)
+✔ [8787/8827] Built FairPCA.LiftDecode (7.7s)
+✔ [8788/8827] Built FairPCA.MarkedFormula (7.0s)
+✔ [8789/8827] Built FairPCA.DecisionTime (5.5s)
+✔ [8790/8827] Built FairPCA.TapeFinish (4.1s)
+✔ [8791/8827] Built FairPCA.TapeEndpoints (4.6s)
+✔ [8792/8827] Built FairPCA.TapeGrid (4.8s)
+✔ [8793/8827] Built FairPCA.SampleGrid (4.5s)
+✔ [8794/8827] Built FairPCA.TapeBlock (4.7s)
+✔ [8795/8827] Built FairPCA.TapeGridSolver (4.9s)
+✔ [8796/8827] Built FairPCA.TapeColumnsFrame (5.1s)
+✔ [8797/8827] Built FairPCA.TapeBox (5.4s)
+✔ [8798/8827] Built FairPCA.SampleGridAccept (4.7s)
+✔ [8799/8827] Built FairPCA.TapeChartValues (4.4s)
+✔ [8800/8827] Built FairPCA.SignGlobalTape (5.3s)
+✔ [8801/8827] Built FairPCA.SampleGridDispatch (5.4s)
+✔ [8802/8827] Built FairPCA.TapeAssemble (6.0s)
+✔ [8803/8827] Built FairPCA.SampleGridDecision (7.7s)
+✔ [8804/8827] Built FairPCA.RecSlice (7.9s)
+✔ [8805/8827] Built FairPCA.RecMerge (7.9s)
+✔ [8806/8827] Built FairPCA.Rapid (7.9s)
+✔ [8807/8827] Built FairPCA.MarkedPick (8.0s)
+✔ [8808/8827] Built FairPCA.RecBase (4.8s)
+✔ [8809/8827] Built FairPCA.RapidFamily (5.1s)
+✔ [8810/8827] Built FairPCA.GridTime (15s)
+✔ [8811/8827] Built FairPCA.RecReads (7.2s)
+✔ [8812/8827] Built FairPCA.RecEnumerate (7.2s)
+✔ [8813/8827] Built FairPCA.RapidPoly (7.1s)
+✔ [8814/8827] Built FairPCA.RapidIndex (7.1s)
+✔ [8815/8827] Built FairPCA.MarkedInterpolation (7.2s)
+✔ [8816/8827] Built FairPCA.FairTime (5.1s)
+✔ [8817/8827] Built FairPCA.LiftRapid (5.7s)
+✔ [8818/8827] Built FairPCA.LiftGrid (6.0s)
+✔ [8819/8827] Built FairPCA.RecSolver (5.0s)
+✔ [8820/8827] Built FairPCA.MarkedTime (5.7s)
+✔ [8821/8827] Built FairPCA.RecStep (4.9s)
+✔ [8822/8827] Built FairPCA.Eliminate (4.0s)
+✔ [8823/8827] Built FairPCA.EliminateTape (4.3s)
+✔ [8824/8827] Built FairPCA.GridComplete (3.0s)
+✔ [8825/8827] Built FairPCA.PaperTheorem (4.1s)
+✔ [8826/8827] Built FairPCA (3.6s)
+Build completed successfully (8827 jobs).
+Checked 4845 theorems across 269 project modules including generated and private declarations.
+Axiom dependencies [propext, Classical.choice, Quot.sound]
+FairPCA.Complexity.theorem1 (k : ℕ) :
+  ∃ M j,
+    ∀ (x : FairPCA.Complexity.Size) (C : FairPCA.Sq ℚ x.n) (A : Fin k → FairPCA.Sq ℚ x.n)
+      (g : Fin (x.s + 1) → FairPCA.Sparse k),
+      FairPCA.InputBounds C A g x.L x.degree →
+        Matrix.IsSymm C →
+          (∀ (i : Fin k), Matrix.IsSymm (A i)) →
+            ∃ Q,
+              FairPCA.OutputSpec x.d x.t (FairPCA.objective C A fun i => FairPCA.sparsePoly (g i)) Q ∧
+                FairPCA.Machine.Multitape.Writes M (FairPCA.Complexity.allHeader x C A g) (x.total ^ j)
+                  (FairPCA.Complexity.Problem.Header.matrix Q)
+FairPCA.Complexity.theorem1_length (k : ℕ) :
+  ∃ M j,
+    ∀ (x : FairPCA.Complexity.Size) (C : FairPCA.Sq ℚ x.n) (A : Fin k → FairPCA.Sq ℚ x.n)
+      (g : Fin (x.s + 1) → FairPCA.Sparse k),
+      FairPCA.InputBounds C A g x.L x.degree →
+        Matrix.IsSymm C →
+          (∀ (i : Fin k), Matrix.IsSymm (A i)) →
+            ∃ Q,
+              FairPCA.OutputSpec x.d x.t (FairPCA.objective C A fun i => FairPCA.sparsePoly (g i)) Q ∧
+                FairPCA.Machine.Multitape.Writes M (FairPCA.Complexity.allHeader x C A g)
+                  (List.length (FairPCA.Complexity.allHeader x C A g) ^ j) (FairPCA.Complexity.Problem.Header.matrix Q)
+FairPCA.Complexity.fairPCA_time (k : ℕ) :
+  ∃ M j,
+    ∀ (n d L t : ℕ) (B : Fin (k + 1) → FairPCA.Sq ℚ n) (hd : d ≤ n),
+      (∀ (i : Fin (k + 1)), Matrix.IsSymm (B i)) →
+        (∀ (l : Fin (k + 1)) (i j : Fin n), FairPCA.Perturb.RatBits L (B l i j)) →
+          ∃ Q,
+            FairPCA.OutputSpec d t (FairPCA.fairValue B) Q ∧
+              FairPCA.Machine.Multitape.Writes M (FairPCA.Complexity.fairHeader L t B hd) ((n + L + t + 2) ^ j)
+                (FairPCA.Complexity.Problem.Header.matrix Q)
+FairPCA.Complexity.fairPCA_explicit (k : ℕ) :
+  ∃ M j,
+    ∀ (n d L t : ℕ) (B : Fin (k + 1) → FairPCA.Sq ℚ n) (hd : d ≤ n),
+      (∀ (i : Fin (k + 1)), Matrix.IsSymm (B i)) →
+        (∀ (l : Fin (k + 1)) (i j : Fin n), FairPCA.Perturb.RatBits L (B l i j)) →
+          ∃ Q,
+            Matrix.transpose Q = Q ∧
+              Q * Q = Q ∧
+                Matrix.rank Q = d ∧
+                  Matrix.rank (FairPCA.toReal Q) = d ∧
+                    (∀ (P : FairPCA.Sq ℝ n),
+                        Matrix.transpose P = P →
+                          P * P = P →
+                            Matrix.rank P = d →
+                              (Finset.univ.inf' ⋯ fun i => (FairPCA.toReal (B i) * P).trace) ≤
+                                (Finset.univ.inf' ⋯ fun i => (FairPCA.toReal (B i) * FairPCA.toReal Q).trace) +
+                                  1 / 2 ^ t) ∧
+                      FairPCA.Machine.Multitape.Writes M (FairPCA.Complexity.fairHeader L t B hd) ((n + L + t + 2) ^ j)
+                        (FairPCA.Complexity.Problem.Header.matrix Q)
+structure FairPCA.Complexity.Size : Type
+number of parameters: 0
+fields:
+  FairPCA.Complexity.Size.n : ℕ
+  FairPCA.Complexity.Size.s : ℕ
+  FairPCA.Complexity.Size.d : ℕ
+  FairPCA.Complexity.Size.L : ℕ
+  FairPCA.Complexity.Size.degree : ℕ
+  FairPCA.Complexity.Size.t : ℕ
+  FairPCA.Complexity.Size.hd : self.d ≤ self.n
+constructor:
+  FairPCA.Complexity.Size.mk (n s d L degree t : ℕ) (hd : d ≤ n) : FairPCA.Complexity.Size
+def FairPCA.Complexity.Size.total : FairPCA.Complexity.Size → ℕ :=
+fun x => x.n + (x.s + 1) + x.degree + x.L + x.t + 2
+structure FairPCA.InputBounds {k n s : ℕ} (C : FairPCA.Sq ℚ n) (B : Fin k → FairPCA.Sq ℚ n)
+  (g : Fin (s + 1) → FairPCA.Sparse k) (L ℓ : ℕ) : Prop
+number of parameters: 8
+fields:
+  FairPCA.InputBounds.lin : ∀ (i j : Fin n), FairPCA.Perturb.RatBits L (C i j)
+  FairPCA.InputBounds.data : ∀ (t : Fin k) (i j : Fin n), FairPCA.Perturb.RatBits L (B t i j)
+  FairPCA.InputBounds.coeff : ∀ (j : Fin (s + 1)), ∀ q ∈ g j, FairPCA.Perturb.RatBits L q.coeff
+  FairPCA.InputBounds.powers : ∀ (j : Fin (s + 1)), ∀ q ∈ g j, ∀ (i : Fin k), q.powers i ≤ ℓ
+  FairPCA.InputBounds.distinct : ∀ (j : Fin (s + 1)), (List.map FairPCA.Term.powers (g j)).Nodup
+constructor:
+  FairPCA.InputBounds.mk {k n s : ℕ} {C : FairPCA.Sq ℚ n} {B : Fin k → FairPCA.Sq ℚ n}
+    {g : Fin (s + 1) → FairPCA.Sparse k} {L ℓ : ℕ} (lin : ∀ (i j : Fin n), FairPCA.Perturb.RatBits L (C i j))
+    (data : ∀ (t : Fin k) (i j : Fin n), FairPCA.Perturb.RatBits L (B t i j))
+    (coeff : ∀ (j : Fin (s + 1)), ∀ q ∈ g j, FairPCA.Perturb.RatBits L q.coeff)
+    (powers : ∀ (j : Fin (s + 1)), ∀ q ∈ g j, ∀ (i : Fin k), q.powers i ≤ ℓ)
+    (distinct : ∀ (j : Fin (s + 1)), (List.map FairPCA.Term.powers (g j)).Nodup) : FairPCA.InputBounds C B g L ℓ
+def FairPCA.Perturb.RatBits : ℕ → ℚ → Prop :=
+fun L z => z.num.natAbs.size ≤ L ∧ z.den.size ≤ L
+def FairPCA.Machine.Multitape.Writes : FairPCA.Machine.Multitape.Machine Unit → List Bool → ℕ → List Bool → Prop :=
+fun M x t y =>
+  ∃ w,
+    FairPCA.Machine.Multitape.Exec M M.start (FairPCA.Machine.Multitape.initial M x) t () w ∧
+      w M.input = FairPCA.Machine.Multitape.cells y
+def FairPCA.OutputSpec : {n : ℕ} → ℕ → ℕ → (FairPCA.Sq ℝ n → ℝ) → FairPCA.Sq ℚ n → Prop :=
+fun {n} d t f Q =>
+  FairPCA.IsProjector d Q ∧
+    Matrix.rank Q = d ∧
+      FairPCA.IsProjector d (FairPCA.toReal Q) ∧
+        Matrix.rank (FairPCA.toReal Q) = d ∧
+          ∃ Pstar,
+            FairPCA.IsProjector d Pstar ∧
+              (∀ (P : FairPCA.Sq ℝ n), FairPCA.IsProjector d P → f P ≤ f Pstar) ∧
+                0 ≤ f Pstar - f (FairPCA.toReal Q) ∧ f Pstar - f (FairPCA.toReal Q) ≤ 1 / 2 ^ t
+'FairPCA.Complexity.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.theorem1_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.fairPCA_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.fairPCA_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+FairPCA.Machine.Uniform.Grid.fixed_dimensional_feasibility (R : ℕ) :
+  ∃ M j,
+    ∀ {r m d : ℕ} (hr : r ≤ R) (B : FairPCA.Systems.Block (Fin r) m),
+      B.Bounded d →
+        FairPCA.Machine.Tape.Runs M (FairPCA.Machine.Uniform.Grid.input hr d B)
+          (((FairPCA.Machine.Uniform.Grid.input hr d B).length + 2) ^ j) [decide B.sat]
+FairPCA.Machine.Uniform.Grid.nonempty_solver (R : ℕ) : Nonempty (FairPCA.Machine.Uniform.Grid.Solver R)
+FairPCA.Lift.tests_degree {r b : ℕ} {f q : Polynomial (FairPCA.Projection.Poly r)}
+  (hf : ∀ (i : ℕ), MvPolynomial.totalDegree (f.coeff i) ≤ b) (hq : ∀ (i : ℕ), MvPolynomial.totalDegree (q.coeff i) ≤ b)
+  (n l i : ℕ) : MvPolynomial.totalDegree (FairPCA.Lift.tests f q n l i) ≤ n * ((n + l) * (b + b) + ((n + l) * b + b))
+'FairPCA.Machine.Uniform.Grid.fixed_dimensional_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Grid.nonempty_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.projection_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.answers_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.answers_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.build_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.solver_of_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.reads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.RecSigns.enumerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Fast.loopRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Rapid.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Marked.sam_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Marked.qry_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Marked.pick_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.Marked.signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Lift.tests_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Lift.decode_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Lift.decode_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+FairPCA.optimize_correct {n k s d : ℕ} (C : FairPCA.Sq ℚ n) (B : Fin k → FairPCA.Sq ℚ n)
+  (g : Fin (s + 1) → FairPCA.PolyCode k) (hd : d ≤ n) (t : ℕ) :
+  FairPCA.OutputSpec d t (FairPCA.objective C B fun j => (g j).poly) (FairPCA.optimize C B g hd t)
+FairPCA.optimizeSparse_correct {k n s d : ℕ} (C : FairPCA.Sq ℚ n) (B : Fin k → FairPCA.Sq ℚ n)
+  (g : Fin (s + 1) → FairPCA.Sparse k) (hd : d ≤ n) (t : ℕ) :
+  FairPCA.OutputSpec d t (FairPCA.objective C B fun j => FairPCA.sparsePoly (g j)) (FairPCA.optimizeSparse C B g hd t)
+FairPCA.theorem1_output {n k s d : ℕ} (C : FairPCA.Sq ℚ n) (B : Fin k → FairPCA.Sq ℚ n)
+  (g : Fin (s + 1) → MvPolynomial (Fin k) ℚ) (hd : d ≤ n) (t : ℕ) :
+  ∃ code,
+    (∀ (j : Fin (s + 1)), (code j).poly = g j) ∧
+      FairPCA.OutputSpec d t (FairPCA.objective C B g) (FairPCA.optimize C B code hd t)
+FairPCA.fairPCA_correct {n k d : ℕ} (B : Fin (k + 1) → FairPCA.Sq ℚ n) (hd : d ≤ n) (t : ℕ) :
+  FairPCA.OutputSpec d t (FairPCA.fairValue B) (FairPCA.fairPCA B hd t)
+FairPCA.theorem1_spectral {k n d s : ℕ} (C : FairPCA.Sq ℚ n) (B : Fin k → FairPCA.Sq ℚ n)
+  (p : Fin (s + 1) → FairPCA.PolyCode k) (hd : 0 < d) (hdn : d < n) (t : ℕ) (W : ℚ)
+  (hap :
+    ∀ (a : ℕ),
+      FairPCA.Perturb.initialExponent t C B p ≤ a →
+        a ≤ FairPCA.Perturb.initialExponent t C B p + (n - k - 1) * n.choose (k + 1) →
+          FairPCA.OptimalMultiplier (FairPCA.pencilAt C B a) (↑W) (FairPCA.lossAt C B p a) d) :
+  have e := FairPCA.objectiveCode C B p;
+  have f := FairPCA.objective C B fun j => (p j).poly;
+  ∃ a b r,
+    FairPCA.Perturb.initialExponent t C B p ≤ a ∧
+      a ≤ FairPCA.Perturb.initialExponent t C B p + (n - k - 1) * n.choose (k + 1) ∧
+        4 ≤ r ∧
+          (∀ (w : Fin k → ℝ) (μ : ℝ), n - k - 1 ≤ (FairPCA.pencilAt C B a w - μ • 1).rank) ∧
+            FairPCA.queries n e.radius t ≤ (1 + n ^ 2) * (t + FairPCA.radiusBits e.radius + 2 * n + 7) ∧
+              ∀ (test : FairPCA.Bisection.Thresholds n → Bool),
+                FairPCA.Decides (FairPCA.pencilAt C B a) (↑W) (↑r) (FairPCA.cutoffRadius ((1 / 2) ^ b) k)
+                    (↑(FairPCA.precision n e.radius t)) d f test →
+                  FairPCA.OutputSpec d t f (FairPCA.runSearch e t test (FairPCA.selectProjector ⋯))
+'FairPCA.theorem1_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.optimizeSparse_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.fairPCA_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.theorem1_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Perturb.objective_rank_window_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Perturb.bounded_dyadic_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.spectral_structure_of_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.correction_coordinates_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.corrected_filter_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.queries_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.bisectionCharge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.volume_stable_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+FairPCA.Complexity.Problem.polynomial_output (k : ℕ) :
+  ∃ j,
+    ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric →
+        ∃ Q,
+          FairPCA.OutputSpec p.size.d p.size.t p.objectiveR Q ∧
+            (FairPCA.Complexity.Problem.Header.matrix Q).length ≤ p.size.total ^ j
+FairPCA.Complexity.Problem.correct_of_decision {k : ℕ} (p : FairPCA.Complexity.Problem k) (hs : p.Symmetric)
+  {test : FairPCA.Bisection.Thresholds p.size.n → Bool} (ht : p.Decision test) :
+  FairPCA.OutputSpec p.size.d p.size.t p.objectiveR (p.answer test)
+FairPCA.Complexity.polynomial_time_of_programs (k : ℕ) (B : FairPCA.Complexity.Programs k) :
+  ∃ M j,
+    ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric →
+        ∃ Q,
+          FairPCA.OutputSpec p.size.d p.size.t p.objectiveR Q ∧
+            FairPCA.Machine.Multitape.Writes M p.header (p.size.total ^ j) (FairPCA.Complexity.Problem.Header.matrix Q)
+'FairPCA.Complexity.Problem.polynomial_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.correct_of_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.polynomial_time_of_programs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.controller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.quadratic_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.penalty_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.exponent_cost_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.recovery_actual_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Small.decides_iff_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Small.compressed_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Plan.driver_writes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Perturb.chooseExponent_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Perturb.quantitative_filter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.window_poly' depends on axioms: [propext, Quot.sound]
+'FairPCA.Complexity.Problem.header_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+FairPCA.Complexity.polynomial_query_reduction (k : ℕ) :
+  ∃ j,
+    ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric →
+        p.branchCount ≤ p.size.total ^ j ∧
+          (∀ (bs : List Bool) (q : FairPCA.Bisection.Thresholds p.size.n),
+              p.tree.question bs = some q → (p.batch q).word.length ≤ p.size.total ^ j) ∧
+            (∀ (q : FairPCA.Bisection.Thresholds p.size.n), ∀ z ∈ p.batch q, z.r ≤ (k + 1) * (k + 3)) ∧
+              ∀ (test : FairPCA.Bisection.Thresholds p.size.n → Bool),
+                (∀ (q : FairPCA.Bisection.Thresholds p.size.n), test q = true ↔ (p.batch q).feasible) →
+                  FairPCA.OutputSpec p.size.d p.size.t p.objectiveR (p.answer test) ∧
+                    (FairPCA.Complexity.Problem.Header.matrix (p.answer test)).length ≤ p.size.total ^ j
+FairPCA.Complexity.fairPCA_polynomial_output (k : ℕ) :
+  ∃ j,
+    ∀ (n d L t : ℕ) (B : Fin (k + 1) → FairPCA.Sq ℚ n),
+      d ≤ n →
+        (∀ (i : Fin (k + 1)), Matrix.IsSymm (B i)) →
+          (∀ (l : Fin (k + 1)) (i j : Fin n), FairPCA.Perturb.RatBits L (B l i j)) →
+            ∃ Q,
+              FairPCA.OutputSpec d t (FairPCA.fairValue B) Q ∧
+                (FairPCA.Complexity.Problem.Header.matrix Q).length ≤ (n + (k + 1) + L + t + 4) ^ j
+FairPCA.Complexity.Problem.coefficient_bits_poly (k : ℕ) :
+  ∃ j,
+    ∀ (p : FairPCA.Complexity.Problem k) (bs : List Bool) (q : FairPCA.Bisection.Thresholds p.size.n),
+      p.tree.question bs = some q →
+        ∀ (I : FairPCA.SystemIndex p.size.n k),
+          ∀ r ∈ (p.restrictions q I).atoms,
+            ∀ (m : Fin (FairPCA.Small.chartVars I) →₀ ℕ),
+              FairPCA.Perturb.RatBits (p.size.total ^ j) (MvPolynomial.coeff m r.2)
+FairPCA.Complexity.Problem.all_batches_poly (k : ℕ) :
+  ∃ j,
+    ∀ (p : FairPCA.Complexity.Problem k) (bs : List Bool) (q : FairPCA.Bisection.Thresholds p.size.n),
+      p.tree.question bs = some q → p.branchCount * (p.batch q).word.length ≤ p.size.total ^ j
+FairPCA.Complexity.polynomial_time_of_machines (k : ℕ) (U : FairPCA.Complexity.DataMachines k)
+  (S : FairPCA.Complexity.FeasibilityMachine ((k + 1) * (k + 3))) :
+  ∃ M j,
+    ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric →
+        ∃ Q,
+          FairPCA.OutputSpec p.size.d p.size.t p.objectiveR Q ∧
+            FairPCA.Machine.Multitape.Writes M p.header (p.size.total ^ j) (FairPCA.Complexity.Problem.Header.matrix Q)
+structure FairPCA.Complexity.DataMachines (k : ℕ) : Type 1
+number of parameters: 1
+fields:
+  FairPCA.Complexity.DataMachines.prepare : FairPCA.Machine.Tape.T
+  FairPCA.Complexity.DataMachines.assemble : FairPCA.Machine.Tape.T
+  FairPCA.Complexity.DataMachines.finish : FairPCA.Machine.Tape.T
+  FairPCA.Complexity.DataMachines.exponent : ℕ
+  FairPCA.Complexity.DataMachines.start : ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric → FairPCA.Machine.Tape.Runs self.prepare p.header (p.size.total ^ self.exponent) p.prepared
+  FairPCA.Complexity.DataMachines.builds : ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric →
+        ∀ (bs : List Bool) (q : FairPCA.Bisection.Thresholds p.size.n),
+          p.tree.question bs = some q →
+            ∃ b,
+              List.Perm b (p.batch q) ∧
+                FairPCA.Machine.Tape.Runs self.assemble (FairPCA.Plan.record p.header bs) (p.size.total ^ self.exponent)
+                  b.word
+  FairPCA.Complexity.DataMachines.output : ∀ (p : FairPCA.Complexity.Problem k),
+      p.Symmetric → p.finishCorrect self.finish (p.size.total ^ self.exponent)
+constructor:
+  FairPCA.Complexity.DataMachines.mk {k : ℕ} (prepare assemble finish : FairPCA.Machine.Tape.T) (exponent : ℕ)
+    (start :
+      ∀ (p : FairPCA.Complexity.Problem k),
+        p.Symmetric → FairPCA.Machine.Tape.Runs prepare p.header (p.size.total ^ exponent) p.prepared)
+    (builds :
+      ∀ (p : FairPCA.Complexity.Problem k),
+        p.Symmetric →
+          ∀ (bs : List Bool) (q : FairPCA.Bisection.Thresholds p.size.n),
+            p.tree.question bs = some q →
+              ∃ b,
+                List.Perm b (p.batch q) ∧
+                  FairPCA.Machine.Tape.Runs assemble (FairPCA.Plan.record p.header bs) (p.size.total ^ exponent) b.word)
+    (output : ∀ (p : FairPCA.Complexity.Problem k), p.Symmetric → p.finishCorrect finish (p.size.total ^ exponent)) :
+    FairPCA.Complexity.DataMachines k
+structure FairPCA.Complexity.FeasibilityMachine (r : ℕ) : Type 1
+number of parameters: 1
+fields:
+  FairPCA.Complexity.FeasibilityMachine.program : FairPCA.Machine.Tape.T
+  FairPCA.Complexity.FeasibilityMachine.exponent : ℕ
+  FairPCA.Complexity.FeasibilityMachine.solves : ∀ (b : FairPCA.Systems.Batch),
+      (∀ z ∈ b, z.r ≤ r) →
+        FairPCA.Machine.Tape.Runs self.program b.word ((b.word.length + 2) ^ self.exponent) [b.accepts]
+constructor:
+  FairPCA.Complexity.FeasibilityMachine.mk {r : ℕ} (program : FairPCA.Machine.Tape.T) (exponent : ℕ)
+    (solves :
+      ∀ (b : FairPCA.Systems.Batch),
+        (∀ z ∈ b, z.r ≤ r) → FairPCA.Machine.Tape.Runs program b.word ((b.word.length + 2) ^ exponent) [b.accepts]) :
+    FairPCA.Complexity.FeasibilityMachine r
+'FairPCA.Complexity.polynomial_query_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.fairPCA_polynomial_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.polynomial_output_all_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.coefficient_bits_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.all_batches_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.recovery_bit_charge_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.batch_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.polynomial_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.all_questions_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.correct_of_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.filter_word_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Problem.decision_iff_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.polynomial_time_of_machines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.polynomial_time_of_programs_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Systems.Batch.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Systems.Block.encode_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.BinaryCells.division_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Small.decides_iff_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Small.paramsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Small.chartVars_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure FairPCA.Machine.Uniform.Grid.Solver (R : ℕ) : Type 1
+number of parameters: 1
+fields:
+  FairPCA.Machine.Uniform.Grid.Solver.program : FairPCA.Machine.Tape.T
+  FairPCA.Machine.Uniform.Grid.Solver.exponent : ℕ
+  FairPCA.Machine.Uniform.Grid.Solver.solves : ∀ {r m d : ℕ} (hr : r ≤ R) (B : FairPCA.Systems.Block (Fin r) m),
+      B.Bounded d →
+        FairPCA.Machine.Tape.Runs self.program (FairPCA.Machine.Uniform.Grid.input hr d B)
+          (((FairPCA.Machine.Uniform.Grid.input hr d B).length + 2) ^ self.exponent) [decide B.sat]
+constructor:
+  FairPCA.Machine.Uniform.Grid.Solver.mk {R : ℕ} (program : FairPCA.Machine.Tape.T) (exponent : ℕ)
+    (solves :
+      ∀ {r m d : ℕ} (hr : r ≤ R) (B : FairPCA.Systems.Block (Fin r) m),
+        B.Bounded d →
+          FairPCA.Machine.Tape.Runs program (FairPCA.Machine.Uniform.Grid.input hr d B)
+            (((FairPCA.Machine.Uniform.Grid.input hr d B).length + 2) ^ exponent) [decide B.sat]) :
+    FairPCA.Machine.Uniform.Grid.Solver R
+FairPCA.Machine.Uniform.prepare_machine (k : ℕ) :
+  ∃ M j, ∀ (p : FairPCA.Complexity.Problem k), FairPCA.Machine.Tape.Runs M p.header (p.size.total ^ j) p.prepared
+FairPCA.Complexity.finish_machine (k : ℕ) :
+  ∃ M j, ∀ (p : FairPCA.Complexity.Problem k), p.finishCorrect M (p.size.total ^ j)
+FairPCA.Machine.Uniform.QueryData.assemble {α : Type} {c : FairPCA.Machine.Uniform.Ctx α} {k : ℕ}
+  {p : α → FairPCA.Complexity.Problem k} {q : (a : α) → FairPCA.Bisection.Thresholds (p a).size.n}
+  {I : (a : α) → FairPCA.SystemIndex (p a).size.n k} (h : FairPCA.Machine.Uniform.QueryData c p q)
+  (hI : FairPCA.Machine.Uniform.ChartAccess c I) {d : α → ℕ} (hd : FairPCA.Machine.Uniform.N c d) :
+  FairPCA.Machine.Uniform.Fast c fun a => FairPCA.Machine.Uniform.Grid.input ⋯ (d a) ((p a).restrictions (q a) (I a))
+FairPCA.Complexity.polynomial_time_all_of_grid (k : ℕ) (S : FairPCA.Machine.Uniform.Grid.Solver ((k + 1) * (k + 3))) :
+  ∃ M j,
+    ∀ (x : FairPCA.Complexity.Size) (C : FairPCA.Sq ℚ x.n) (A : Fin k → FairPCA.Sq ℚ x.n)
+      (g : Fin (x.s + 1) → FairPCA.Sparse k),
+      FairPCA.InputBounds C A g x.L x.degree →
+        Matrix.IsSymm C →
+          (∀ (i : Fin k), Matrix.IsSymm (A i)) →
+            ∃ Q,
+              FairPCA.OutputSpec x.d x.t (FairPCA.objective C A fun i => FairPCA.sparsePoly (g i)) Q ∧
+                FairPCA.Machine.Multitape.Writes M (FairPCA.Complexity.allHeader x C A g) (x.total ^ j)
+                  (FairPCA.Complexity.Problem.Header.matrix Q)
+FairPCA.Complexity.fairPCA_time_of_grid (k : ℕ) (S : FairPCA.Machine.Uniform.Grid.Solver ((k + 2) * (k + 4))) :
+  ∃ M j,
+    ∀ (n d L t : ℕ) (B : Fin (k + 1) → FairPCA.Sq ℚ n) (hd : d ≤ n),
+      (∀ (i : Fin (k + 1)), Matrix.IsSymm (B i)) →
+        (∀ (l : Fin (k + 1)) (i j : Fin n), FairPCA.Perturb.RatBits L (B l i j)) →
+          ∃ Q,
+            FairPCA.OutputSpec d t (FairPCA.fairValue B) Q ∧
+              FairPCA.Machine.Multitape.Writes M (FairPCA.Complexity.fairHeader L t B hd)
+                ((n + (k + 1) + L + t + 4) ^ j) (FairPCA.Complexity.Problem.Header.matrix Q)
+FairPCA.Machine.Uniform.Grid.nonempty_solver_one : Nonempty (FairPCA.Machine.Uniform.Grid.Solver 1)
+FairPCA.Critical.pattern_count {r m d : ℕ} {ι : Type} [Fintype ι] (x : ι → Fin r → ℝ)
+  (f : Fin m → MvPolynomial (Fin r) ℝ) (hd : ∀ (i : Fin m), (f i).totalDegree ≤ d)
+  (hx : Function.Injective fun j i => FairPCA.SignQueries.code ((MvPolynomial.eval (x j)) (f i))) :
+  Fintype.card ι ≤ FairPCA.Critical.cap r m d
+FairPCA.Projection.sat_iff {m r : ℕ} (P : FairPCA.Projection.Build) (B : FairPCA.Projection.Family r m) :
+  FairPCA.Systems.Block.sat B ↔ (FairPCA.Projection.solve (fun {r m} => P) r m B).any (FairPCA.Sample.accept B) = true
+structure FairPCA.Projection.Data {m r : ℕ} (B : FairPCA.Projection.Family (r + 1) m)
+  (S : List (FairPCA.SignQueries.Pattern m)) : Type
+number of parameters: 4
+fields:
+  FairPCA.Projection.Data.width : ℕ
+  FairPCA.Projection.Data.tests : FairPCA.Projection.Family r self.width
+  FairPCA.Projection.Data.read : FairPCA.SignQueries.Pattern self.width →
+      Fin (FairPCA.SignQueries.globalRows S).length → ℚ
+  FairPCA.Projection.Data.correct : ∀ (x : Fin r → ℝ) (i : Fin (FairPCA.SignQueries.globalRows S).length),
+      self.read (FairPCA.Projection.signAt self.tests x) i =
+        FairPCA.Sample.signatures B x ((FairPCA.SignQueries.globalRows S).get i)
+constructor:
+  FairPCA.Projection.Data.mk {m r : ℕ} {B : FairPCA.Projection.Family (r + 1) m}
+    {S : List (FairPCA.SignQueries.Pattern m)} (width : ℕ) (tests : FairPCA.Projection.Family r width)
+    (read : FairPCA.SignQueries.Pattern width → Fin (FairPCA.SignQueries.globalRows S).length → ℚ)
+    (correct :
+      ∀ (x : Fin r → ℝ) (i : Fin (FairPCA.SignQueries.globalRows S).length),
+        read (FairPCA.Projection.signAt tests x) i =
+          FairPCA.Sample.signatures B x ((FairPCA.SignQueries.globalRows S).get i)) :
+    FairPCA.Projection.Data B S
+'FairPCA.Machine.determinant_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.prepare_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Reply.view_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.Stage.query_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.finish_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.ReadHeader.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Grid.samples_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.QueryData.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.existsChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.programs_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.polynomial_time_all_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Complexity.fairPCA_time_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Hermite.signature_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.hermite_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.signature_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Grid.moments_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Signs.compute_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Grid.nonempty_solver_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Sample.match_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Critical.pattern_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Sample.fixed_signature_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Machine.Uniform.Signs.fiber_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.step_rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.sat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+FairPCA.Projection.candidate_tests_degree {r m d : ℕ} {B : FairPCA.Projection.Family (r + 1) m}
+  (hd : FairPCA.Systems.Block.Bounded B d) :
+  FairPCA.Systems.Block.Bounded (FairPCA.Projection.coefficientBlock (FairPCA.Projection.candidates B) (m * d)) (m * d)
+FairPCA.Projection.recover_product {r m d : ℕ} {B : FairPCA.Projection.Family (r + 1) m}
+  (hd : FairPCA.Systems.Block.Bounded B d) (x : FairPCA.Projection.Point r) :
+  FairPCA.Sample.slice (Rat.castHom ℝ) x
+      ((FairPCA.Projection.marked B.atoms).coeff
+        (FairPCA.Projection.readIndex d
+          (FairPCA.Projection.signAt (FairPCA.Projection.coefficientBlock (FairPCA.Projection.candidates B) (m * d))
+            x))) =
+    FairPCA.Sample.product (FairPCA.Sample.fiber (Rat.castHom ℝ) x B)
+def FairPCA.Projection.widthCap : ℕ → ℕ → ℕ → ℕ :=
+fun m d rows => (m + 1) * (m * d + 1) * (1 + rows * (2 * (2 * (m * d) + 4)))
+FairPCA.Projection.projection_width {r m d : ℕ} {B : FairPCA.Projection.Family (r + 1) m}
+  (hd : FairPCA.Systems.Block.Bounded B d) (S : List (FairPCA.SignQueries.Pattern m)) :
+  ∃ P, P.width ≤ FairPCA.Projection.widthCap m d (FairPCA.SignQueries.globalRows S).length
+FairPCA.Projection.projection_step_width {r m d : ℕ} {B : FairPCA.Projection.Family (r + 1) (m + 1)}
+  (hd : FairPCA.Systems.Block.Bounded B d) :
+  (FairPCA.Projection.project B
+        (FairPCA.SignQueries.expand (FairPCA.Projection.patterns (FairPCA.Projection.shorter B)))).width ≤
+    FairPCA.Projection.widthCap (m + 1) d (3 * FairPCA.Critical.cap (r + 1) m d)
+FairPCA.Projection.sat_iff_patterns {r m : ℕ} (B : FairPCA.Projection.Family r m) :
+  FairPCA.Systems.Block.sat B ↔ (FairPCA.Projection.patterns B).any (FairPCA.Sample.accept B) = true
+'FairPCA.Projection.profile_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.recover_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.local_signature_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.projection_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.projection_step_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.patterns_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairPCA.Projection.sat_iff_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Executable tests passed.
+Specialization examples passed.
+replaying FairPCA
+replaying FairPCA.TapeProjectKey
+replaying FairPCA.SignCompute
+replaying FairPCA.TapeAssemble
+replaying FairPCA.VolumeWork
+replaying FairPCA.HermiteSolve
+replaying FairPCA.Bounds
+replaying FairPCA.RecSolver
+replaying FairPCA.SignReadout
+replaying FairPCA.Density
+replaying FairPCA.SignStrategy
+replaying FairPCA.TapeRead
+replaying FairPCA.ColumnSelection
+replaying FairPCA.Sparse
+replaying FairPCA.ExprBits
+replaying FairPCA.LiftGrid
+replaying FairPCA.CriticalCount
+replaying FairPCA.MinorBound
+replaying FairPCA.SignTape
+replaying FairPCA.RapidIndex
+replaying FairPCA.ThresholdBits
+replaying FairPCA.ScalarTests
+replaying FairPCA.LiftRapid
+replaying FairPCA.SignBasis
+replaying FairPCA.SampleSigns
+replaying FairPCA.TapeExponentTuple
+replaying FairPCA.Compress
+replaying FairPCA.MinorCompute
+replaying FairPCA.VolumeSearch
+replaying FairPCA.AuxHeight
+replaying FairPCA.CriticalPoint
+replaying FairPCA.ChartData
+replaying FairPCA.MinorCost
+replaying FairPCA.SignGlobalTape
+replaying FairPCA.TapeGrid
+replaying FairPCA.ProjectionLocalPoly
+replaying FairPCA.PerturbLoss
+replaying FairPCA.SampleHermite
+replaying FairPCA.SignGreedy
+replaying FairPCA.RecoveryCost
+replaying FairPCA.TapeProjectScan
+replaying FairPCA.HermitePairs
+replaying FairPCA.TapeFinish
+replaying FairPCA.SignProducts
+replaying FairPCA.InputBits
+replaying FairPCA.LiftTape
+replaying FairPCA.MinorBits
+replaying FairPCA.Theorem
+replaying FairPCA.HermiteInertia
+replaying FairPCA.PatternBound
+replaying FairPCA.MinorBasis
+replaying FairPCA.ProjectionComplete
+replaying FairPCA.Rapid
+replaying FairPCA.PolyColumns
+replaying FairPCA.MarkedTime
+replaying FairPCA.BitTheorem
+replaying FairPCA.MarkedPick
+replaying FairPCA.Reduction
+replaying FairPCA.BlockDegree
+replaying FairPCA.TapeExponent
+replaying FairPCA.SampleVariations
+replaying FairPCA.TapeExponentPad
+replaying FairPCA.MarkedInterpolation
+replaying FairPCA.FairTime
+replaying FairPCA.RecStep
+replaying FairPCA.ArithmeticBits
+replaying FairPCA.Expr
+replaying FairPCA.Monomials
+replaying FairPCA.Machine.RationalParts
+replaying FairPCA.Machine.WordDistribute
+replaying FairPCA.Machine.WordCore
+replaying FairPCA.Machine.DetTime
+replaying FairPCA.Machine.ReadUnary
+replaying FairPCA.Machine.UniformClosure
+replaying FairPCA.Machine.NatMachines
+replaying FairPCA.Machine.DeterminantMachine
+replaying FairPCA.Machine.NatBits
+replaying FairPCA.Machine.BitMachine
+replaying FairPCA.Machine.NatOps
+replaying FairPCA.Machine.FLSize
+replaying FairPCA.Machine.RationalMachines
+replaying FairPCA.Machine.UniformDualLoop
+replaying FairPCA.Machine.DetProgram
+replaying FairPCA.Machine.WordLibrary
+replaying FairPCA.Machine.FLRecurrence
+replaying FairPCA.Machine.UniformLength
+replaying FairPCA.Machine.DenseCode
+replaying FairPCA.Machine.NatCarry
+replaying FairPCA.Machine.RationalGCD
+replaying FairPCA.Machine.UniformTab
+replaying FairPCA.Machine.UniformPoly
+replaying FairPCA.Machine.UniformSliceMatrix
+replaying FairPCA.Machine.WordAggregate
+replaying FairPCA.Machine.SlackCostField
+replaying FairPCA.Machine.TapeMap
+replaying FairPCA.Machine.UniformParse
+replaying FairPCA.Machine.DetEncoding
+replaying FairPCA.Machine.Multitape
+replaying FairPCA.Machine.Tape
+replaying FairPCA.Machine.UniformSum
+replaying FairPCA.Machine.ReadEntry
+replaying FairPCA.Machine.NatFold
+replaying FairPCA.Machine.WordScalar
+replaying FairPCA.Machine.UniformBase
+replaying FairPCA.Machine.TapeCompose
+replaying FairPCA.Machine.Word
+replaying FairPCA.Machine.ReadRational
+replaying FairPCA.Machine.ReadNatural
+replaying FairPCA.Machine.UniformCode
+replaying FairPCA.SampleGridDispatch
+replaying FairPCA.RapidPoly
+replaying FairPCA.Penalty
+replaying FairPCA.Sample
+replaying FairPCA.SampleGrid
+replaying FairPCA.VolumeDet
+replaying FairPCA.ArithmeticCharge
+replaying FairPCA.RecBase
+replaying FairPCA.RapidFamily
+replaying FairPCA.TapeMax
+replaying FairPCA.RecReads
+replaying FairPCA.Shift
+replaying FairPCA.RadiusFormula
+replaying FairPCA.SourceHeight
+replaying FairPCA.RecEnumerate
+replaying FairPCA.ProjectionLocalEntry
+replaying FairPCA.ProjectionLocalSample
+replaying FairPCA.Certificate
+replaying FairPCA.EliminateTape
+replaying FairPCA.ProjectionLocal
+replaying FairPCA.TapeColumnsFrame
+replaying FairPCA.HermiteInterpolation
+replaying FairPCA.ProjectionCramer
+replaying FairPCA.SampleFiber
+replaying FairPCA.Witness
+replaying FairPCA.SignWords
+replaying FairPCA.FastRecovery
+replaying FairPCA.TapeEndpoints
+replaying FairPCA.TapeColumns
+replaying FairPCA.ProjectionAuxWidth
+replaying FairPCA.BlockHeight
+replaying FairPCA.DecisionTime
+replaying FairPCA.Quantitative
+replaying FairPCA.SignGlobal
+replaying FairPCA.Inversions
+replaying FairPCA.FilterAction
+replaying FairPCA.LiftAlgebra
+replaying FairPCA.SystemDegree
+replaying FairPCA.Basic
+replaying FairPCA.TapeProject
+replaying FairPCA.Frames
+replaying FairPCA.HermiteRoots
+replaying FairPCA.Literals
+replaying FairPCA.FilterDegree
+replaying FairPCA.GridTime
+replaying FairPCA.PenaltyBounds
+replaying FairPCA.VolumeBits
+replaying FairPCA.HermiteRat
+replaying FairPCA.ProjectionLocalMatrix
+replaying FairPCA.ReplyFormula
+replaying FairPCA.Rotation
+replaying FairPCA.ColumnHeight
+replaying FairPCA.Compile
+replaying FairPCA.TapeReply
+replaying FairPCA.Filter
+replaying FairPCA.Charts
+replaying FairPCA.SampleMoments
+replaying FairPCA.SignRows
+replaying FairPCA.Budget
+replaying FairPCA.TapeColumnsClear
+replaying FairPCA.SampleGridDecision
+replaying FairPCA.ProjectionProduct
+replaying FairPCA.SampleTime
+replaying FairPCA.Relations
+replaying FairPCA.SignStage
+replaying FairPCA.Grid
+replaying FairPCA.SampleFilter
+replaying FairPCA.VolumeSizes
+replaying FairPCA.SmallSystems
+replaying FairPCA.SampleGridPad
+replaying FairPCA.TapeBlock
+replaying FairPCA.Projectors
+replaying FairPCA.NormCheck
+replaying FairPCA.MultiplierHeight
+replaying FairPCA.ColumnDegree
+replaying FairPCA.RecLoop
+replaying FairPCA.AllRanks
+replaying FairPCA.SampleGridAccept
+replaying FairPCA.HermiteMoments
+replaying FairPCA.MinorWork
+replaying FairPCA.TapeObjective
+replaying FairPCA.CriticalCells
+replaying FairPCA.PolyTests
+replaying FairPCA.SampleRational
+replaying FairPCA.Bisection
+replaying FairPCA.SystemHeight
+replaying FairPCA.Header
+replaying FairPCA.Filtered
+replaying FairPCA.Residual
+replaying FairPCA.LiftDecode
+replaying FairPCA.RecMerge
+replaying FairPCA.ClearPoly
+replaying FairPCA.FilterHeight
+replaying FairPCA.TapeProjectLoop
+replaying FairPCA.PerturbedWindow
+replaying FairPCA.ProjectionAuxiliary
+replaying FairPCA.Driver
+replaying FairPCA.QueryBits
+replaying FairPCA.SampleAll
+replaying FairPCA.SampleInterpolation
+replaying FairPCA.MatrixHeight
+replaying FairPCA.RecSlice
+replaying FairPCA.TapeNat
+replaying FairPCA.Quadratic
+replaying FairPCA.Batch
+replaying FairPCA.FilterMatrix
+replaying FairPCA.SystemCode
+replaying FairPCA.PencilHeight
+replaying FairPCA.Spectral
+replaying FairPCA.SignGram
+replaying FairPCA.Perturbation
+replaying FairPCA.QuantParameters
+replaying FairPCA.TapeCharts
+replaying FairPCA.GridComplete
+replaying FairPCA.SampleMachine
+replaying FairPCA.PaperTheorem
+replaying FairPCA.TapeObjectiveFormula
+replaying FairPCA.Degree
+replaying FairPCA.SignProjection
+replaying FairPCA.MinorSearch
+replaying FairPCA.Coordinates
+replaying FairPCA.VolumeRecover
+replaying FairPCA.TapeArray
+replaying FairPCA.TapeExponentTest
+replaying FairPCA.ProjectionProfiles
+replaying FairPCA.TapeChartValues
+replaying FairPCA.PerturbationBound
+replaying FairPCA.Search
+replaying FairPCA.SampleJumps
+replaying FairPCA.Cost
+replaying FairPCA.LiftDegree
+replaying FairPCA.NumHeight
+replaying FairPCA.Hermite
+replaying FairPCA.HermiteTape
+replaying FairPCA.QuantFilter
+replaying FairPCA.ClearTests
+replaying FairPCA.TapeExponentMin
+replaying FairPCA.Oracle
+replaying FairPCA.QuantBox
+replaying FairPCA.CriticalShift
+replaying FairPCA.MarkedFormula
+replaying FairPCA.TapeBox
+replaying FairPCA.SampleSignature
+replaying FairPCA.SignLoop
+replaying FairPCA.Resources
+replaying FairPCA.Eliminate
+replaying FairPCA.QuantGap
+replaying FairPCA.Volume
+replaying FairPCA.TapeRadius
+replaying FairPCA.Recovery
+replaying FairPCA.FixedK
+replaying FairPCA.HermiteMachine
+replaying FairPCA.TapeChartTuple
+replaying FairPCA.Height
+replaying FairPCA.MinorInput
+replaying FairPCA.Main
+replaying FairPCA.TapeGridSolver
+replaying FairPCA.Objective
+replaying FairPCA.MinorHeight
+replaying FairPCA.TapeProjectRecover
+Kernel replay passed.
